@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: unlockvcux3
+    runtime: static
+    staticPublishPath: .
